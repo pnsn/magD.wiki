@@ -10,8 +10,19 @@
 * qconst = float, default 300.0
 * beta = float, default 3.5
 
-For source data, create a data_src dict:
+For source data, create a data_src dict with the following attributes:
+* csv_path: path to csv file*
+* starttime: startime for PSD
+* endtime: endtime for PSD 
+* color: matplotlib marker color
+* symbol: matplotlib marker symbol
+* size: matplotlib marker size
+* label: matplot lib legend label
+* unit: matplotlib unit label for colorbar
+* klass: class of object (scnl, city, event)
+All matplotlib objects can be overridden to avoid a rerun
 <pre>
+# example
 data_srcs = {'existing_bb':
              {
                  'csv_path': 'csv/2019_eew/existing_bb.csv',
