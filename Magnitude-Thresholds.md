@@ -10,6 +10,8 @@
 * qconst = float, default 300.0
 * beta = float, default 3.5
 
+The data are populated using a csv file of the following form:
+
 For source data, create a data_src dict with the following attributes:
 * csv_path: path to csv file*
 * starttime: startime for PSD
@@ -20,7 +22,8 @@ For source data, create a data_src dict with the following attributes:
 * label: matplot lib legend label
 * unit: matplotlib unit label for colorbar
 * klass: class of object (scnl, city, event)
-All matplotlib objects can be overridden to avoid a rerun
+
+All matplotlib objects can be overridden after the magD obj by setting the magD.markers 
 <pre>
 # example
 data_srcs = {'existing_bb':
