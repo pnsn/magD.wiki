@@ -11,7 +11,8 @@
 * beta = float, default 3.5
 
 For source data, create a data_src dict:
-`data_srcs = {'existing_bb':
+<pre>
+data_srcs = {'existing_bb':
              {
                  'csv_path': 'csv/2019_eew/existing_bb.csv',
                  'starttime': '2019-01-01',
@@ -47,7 +48,8 @@ For source data, create a data_src dict:
                  'label': "Existing",
                  'klass': 'scnl'
              }
-             }`
+             }
+</pre>
 MagD performs a grid analysis of the input boundaries and at each origin analysis each station for lowest detectable magnitude using PSD plots. 
 ![Alt text](https://github.com/pnsn/magD/blob/master/readme_images/mag_thresh_4th.png "Four station PSD solution")
 
