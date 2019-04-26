@@ -10,6 +10,45 @@
 * qconst = float, default 300.0
 * beta = float, default 3.5
 
+For source data, create a data_src dict:
+`data_srcs = {'existing_bb':`
+             `{`
+                 `'csv_path': 'csv/2019_eew/existing_bb.csv',`
+                 `'starttime': '2019-01-01',`
+                 `'endtime': '2019-03-31',`
+                 `'color': 'Yellow',`
+                 `'symbol': '^',`
+                 `'size': 50,`
+                 `'label': "Existing BB",`
+                 `'unit': 'Mw',`
+                 `'klass': 'scnl'`
+             `},`
+             `'existing_sm':`
+             `{`
+                 `'csv_path': 'csv/2019_eew/existing_sm.csv',`
+                 `'starttime': '2019-01-01',`
+                 `'endtime': '2019-03-31',`
+                 `'color': 'blue',`
+                 `'symbol': 'o',`
+                 `'size': 50,`
+                 `'unit': 'Mw',`
+                 `'label': "Existing SM",`
+                 `'klass': 'scnl'`
+             `},`
+             `'current':`
+             `{`
+                 `'csv_path': 'csv/2019_eew/current.csv',`
+                 `'starttime': '2019-01-01',`
+                 `'endtime': '2019-03-31',`
+                 `'color': 'yellow',`
+                 `'symbol': '^',`
+                 `'size': 50,`
+                 `'unit': 'Mw',`
+                 `'label': "Existing",`
+                 `'klass': 'scnl'`
+             `}`
+             `}`
+
 MagD performs a grid analysis of the input boundaries and at each origin analysis each station for lowest detectable magnitude using PSD plots. 
 ![Alt text](https://github.com/pnsn/magD/blob/master/readme_images/mag_thresh_4th.png "Four station PSD solution")
 
